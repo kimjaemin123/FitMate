@@ -2,8 +2,8 @@
 
 카메라 기반 실시간 운동 자세 인식 및 개인 운동 기록 관리 웹 앱입니다. 머신러닝 수업 프로젝트로 제작되었습니다.
 
-- GitHub 저장소: **[실제 GitHub 저장소 URL 기입]**
-- 실행 주소: **[실제 Cloudflare Pages URL 기입]**
+- GitHub 저장소: https://github.com/kimjaemin123/FitMate
+- 실행 주소: https://fitmate-workout.pages.dev/
 
 ## 주요 기능
 
